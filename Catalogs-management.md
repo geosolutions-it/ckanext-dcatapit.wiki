@@ -15,12 +15,14 @@ Below some examples of some relevant catalogs to test during the ongoing develop
    Veneto http://dati.veneto.it/
 
 2. CKAN catalogs not compliant with the DCAT-AP_IT profile which expose json file (data.json DCAT JSON harvester): 
+
    Genova http://dati.comune.genova.it/data.json
 
    Lombardia https://www.dati.lombardia.it/data.json  —> qui mi si impalla tutto l’harvesting ma so che stanno lavorando 
    per rendersi conformi al profilo!
 
 3. CKAN catalogs with several problems on Tags: 
+
    Regione Sardegna (several errors on tags, 801 dataset, only the half part can be currently harvested due to the 
    exsisting issues on tags validation), http://opendata.regione.sardegna.it/
 
