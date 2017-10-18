@@ -1,4 +1,4 @@
-Ckan's extension for the DCAT-AP_IT profile
+Ckan's extension for the DCAT_AP-IT profile
 
 # Documentation
 
