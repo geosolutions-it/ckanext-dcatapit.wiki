@@ -1,4 +1,4 @@
-# Testing the existing PA's catalogs across the current development
+# Testing the existing PA's catalogs across the current developments
 
 Below some examples of some relevant catalogs to test during the ongoing developments:
 
