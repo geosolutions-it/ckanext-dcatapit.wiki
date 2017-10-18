@@ -4,15 +4,15 @@ Below some examples of some relevant catalogs to test during the ongoing develop
 
 
 1. CKAN catalogs not compliant with the DCAT-AP_IT profile:  
-Bari http://opendata.comune.bari.it/
+   Bari http://opendata.comune.bari.it/
 
-Basilicata http://dati.regione.basilicata.it/
+   Basilicata http://dati.regione.basilicata.it/
 
-Umbria http://dati.umbria.it/
+   Umbria http://dati.umbria.it/
 
-Marche http://goodpa.regione.marche.it/
+   Marche http://goodpa.regione.marche.it/
 
-Veneto http://dati.veneto.it/
+   Veneto http://dati.veneto.it/
 
 2. CKAN catalogs not compliant with the DCAT-AP_IT profile which expose json file (data.json DCAT JSON harvester): 
 Genova http://dati.comune.genova.it/data.json, 
