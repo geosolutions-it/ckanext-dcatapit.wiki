@@ -1,3 +1,5 @@
+Ckan's extension for the DCAT AP_IT profile
+
 # Documentation
 
 - [Overview](https://github.com/geosolutions-it/ckanext-dcatapit/blob/master/README.md#overview)
