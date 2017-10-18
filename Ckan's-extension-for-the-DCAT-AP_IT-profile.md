@@ -17,6 +17,6 @@
 - [Contributing](https://github.com/geosolutions-it/ckanext-dcatapit/blob/master/README.md#contributing)
 - [Support, Communication and Credits](https://github.com/geosolutions-it/ckanext-dcatapit/blob/master/README.md#support-communication-and-credits)
 
-# Next Steps and involved development
+# Next Steps and involved developments
 
 [Catalogs management](https://github.com/geosolutions-it/ckanext-dcatapit/wiki/Catalogs-management)
