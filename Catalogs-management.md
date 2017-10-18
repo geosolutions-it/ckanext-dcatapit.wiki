@@ -4,6 +4,7 @@ Below some examples of some relevant catalogs to test during the ongoing develop
 
 
 1. CKAN catalogs not compliant with the DCAT-AP_IT profile:  
+
    Bari http://opendata.comune.bari.it/
 
    Basilicata http://dati.regione.basilicata.it/
