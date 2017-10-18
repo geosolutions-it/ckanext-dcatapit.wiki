@@ -15,14 +15,14 @@ Below some examples of some relevant catalogs to test during the ongoing develop
 
    Veneto http://dati.veneto.it/
 
-**2. CKAN catalogs not compliant with the DCAT-AP_IT profile which expose json file (data.json DCAT JSON harvester): **
+**2. CKAN catalogs not compliant with the DCAT-AP_IT profile which expose json file (data.json DCAT JSON harvester)**:
 
    Genova http://dati.comune.genova.it/data.json
 
    Lombardia https://www.dati.lombardia.it/data.json  —> qui mi si impalla tutto l’harvesting ma so che stanno lavorando 
    per rendersi conformi al profilo!
 
-**3. CKAN catalogs with several problems on Tags: **
+**3. CKAN catalogs with several problems on Tags**:
 
    Regione Sardegna (several errors on tags, 801 dataset, only the half part can be currently harvested due to the 
    exsisting issues on tags validation), http://opendata.regione.sardegna.it/
@@ -31,7 +31,7 @@ Below some examples of some relevant catalogs to test during the ongoing develop
 
    The involved tags are mainly in geospatial data (same problem for Sardegna, Bolzano and Trentino)
 
-**4. Good RDF catalogs: **
+**4. Good RDF catalogs**:
 
    MIBACT (http://dati.beniculturali.it/sparql?default-graph-uri=&query=construct+%7B%3Fs+%3Fp+%3Fo%7Dwhere%7Bgraph+%3Chttp%3A%2F%2Fdati.beniculturali.it%2Fdescrizione_dataset%3E+%7B%3Fs+%3Fp+%3Fo%7D%7D&format=application%2Frdf%2Bxml))
 
