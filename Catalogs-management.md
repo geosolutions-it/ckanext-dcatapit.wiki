@@ -36,5 +36,4 @@ Below some examples of some relevant catalogs to test during the ongoing develop
    Protezione Civile (http://dati.protezionecivile.it/geoportalOD/GetCatalogXSL)
 
    Regione Piemonte (ha qualche errorino ancora ma dipende da loro 
-   http://api.smartdatanet.it/metadataapi/api/dcat/dataset_list?
-   opendata=true&tenant=regpie&rows=1000&linkedData=true&outputFormat=turtle)
+   http://api.smartdatanet.it/metadataapi/api/dcat/dataset_list?opendata=true&tenant=regpie&rows=1000&linkedData=true&outputFormat=turtle)
