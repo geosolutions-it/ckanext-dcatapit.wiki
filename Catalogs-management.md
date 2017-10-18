@@ -31,6 +31,7 @@ Below some examples of some relevant catalogs to test during the ongoing develop
    The involved tags are mainly in geospatial data (same problem for Sardegna, Bolzano and Trentino)
 
 4. Good RDF catalogs: 
+
    MIBACT (http://dati.beniculturali.it/sparql?default-graph-uri=&query=construct+%7B%3Fs+%3Fp+%3Fo%7Dwhere%7Bgraph+%3Chttp%3A%2F%2Fdati.beniculturali.it%2Fdescrizione_dataset%3E+%7B%3Fs+%3Fp+%3Fo%7D%7D&format=application%2Frdf%2Bxml))
 
    Camera di Commercio di Macerata (http://www.mc.camcom.it/uploaded/linked-open-data/dcat-opendata-catalog.rdf)
