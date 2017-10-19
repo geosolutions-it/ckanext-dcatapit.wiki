@@ -19,8 +19,7 @@ Below some examples of some relevant catalogs to test during the ongoing develop
 
    Genova http://dati.comune.genova.it/data.json
 
-   Lombardia https://www.dati.lombardia.it/data.json  —> qui mi si impalla tutto l’harvesting ma so che stanno lavorando 
-   per rendersi conformi al profilo!
+   Lombardia https://www.dati.lombardia.it/data.json  —> here there are blockers during harvesting but they are not still compliant with dcatapit profile (work in progress)
 
 **3. CKAN catalogs with several problems on Tags**:
 
@@ -39,5 +38,5 @@ Below some examples of some relevant catalogs to test during the ongoing develop
 
    Protezione Civile (http://dati.protezionecivile.it/geoportalOD/GetCatalogXSL)
 
-   Regione Piemonte (ha qualche errorino ancora ma dipende da loro 
+   Regione Piemonte (some small error depending by Regione Piemonte, nothing to do at the moment 
    http://api.smartdatanet.it/metadataapi/api/dcat/dataset_list?opendata=true&tenant=regpie&rows=1000&linkedData=true&outputFormat=turtle)
