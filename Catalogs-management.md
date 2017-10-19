@@ -38,5 +38,5 @@ Below some examples of some relevant catalogs to test during the ongoing develop
 
    Protezione Civile (http://dati.protezionecivile.it/geoportalOD/GetCatalogXSL)
 
-   Regione Piemonte (some small error depending by Regione Piemonte, nothing to do at the moment 
+   Regione Piemonte (some small error that depends on Regione Piemonte, nothing to do at the moment 
    http://api.smartdatanet.it/metadataapi/api/dcat/dataset_list?opendata=true&tenant=regpie&rows=1000&linkedData=true&outputFormat=turtle)
