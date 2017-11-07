@@ -42,4 +42,4 @@ Below some examples of some relevant catalogs to test during the ongoing develop
    http://api.smartdatanet.it/metadataapi/api/dcat/dataset_list?opendata=true&tenant=regpie&rows=1000&linkedData=true&outputFormat=turtle)
 
 ### Complete list of Harvest Sources
-[HERE](https://docs.google.com/spreadsheets/d/1bShW5SiGf3ByUa3bst2USSaXQOtgRSWaCHXWIJRnCcI/edit#gid=191595306) a complete list of Harvest Sources useful for testing:
+[HERE](https://docs.google.com/spreadsheets/d/1bShW5SiGf3ByUa3bst2USSaXQOtgRSWaCHXWIJRnCcI/edit#gid=191595306) a complete list of Harvest Sources useful for testing
