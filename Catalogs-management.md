@@ -5,15 +5,33 @@ Below some examples of some relevant catalogs to test during the ongoing develop
 
 **1. CKAN catalogs not compliant with the DCAT-AP_IT profile**: 
 
-   Bari http://opendata.comune.bari.it/
+   - [x] Bari http://opendata.comune.bari.it/   
+       - Harvester: "CKAN harvester for DCATAPIT"
+       - Configuration:
 
-   Basilicata http://dati.regione.basilicata.it/
+             {"default_extras":{
+                 "source_catalog_title":"Comune di Bari",
+                 "source_catalog_description":"Catalogo OpenData del Comune di Bari",  
+                 "source_catalog_homepage":"http://opendata.comune.bari.it/", 
+                 "source_catalog_language":"ITA", 
+                 "source_catalog_modified":"2017-01-01T00:00:00"}}
 
-   Umbria http://dati.umbria.it/
+   - [x] Basilicata http://dati.regione.basilicata.it/
+       - Harvester: "CKAN harvester for DCATAPIT"
+       - Configuration:
 
-   Marche http://goodpa.regione.marche.it/
+             {"default_extras":{
+                 "source_catalog_title":"Regione Basilicata",
+                 "source_catalog_description":"Catalogo OpenData della Regione Basilicata",  
+                 "source_catalog_homepage":"http://dati.regione.basilicata.it/", 
+                 "source_catalog_language":"ITA", 
+                 "source_catalog_modified":"2017-01-01T00:00:00"}}
 
-   Veneto http://dati.veneto.it/
+   - [ ] Umbria http://dati.umbria.it/
+
+   - [ ] Marche http://goodpa.regione.marche.it/
+
+   - [ ] Veneto http://dati.veneto.it/
 
 **2. CKAN catalogs not compliant with the DCAT-AP_IT profile which expose json file (data.json DCAT JSON harvester)**:
 
