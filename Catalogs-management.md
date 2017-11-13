@@ -41,10 +41,21 @@ Below some examples of some relevant catalogs to test during the ongoing develop
 
 **3. CKAN catalogs with several problems on Tags**:
 
-   Regione Sardegna (several errors on tags, 801 dataset, only the half part can be currently harvested due to the 
-   exsisting issues on tags validation), http://opendata.regione.sardegna.it/
+   - [x] Regione Sardegna (several errors on tags, 801 dataset, only the half part can be currently harvested due to the exsisting issues on tags validation), http://opendata.regione.sardegna.it/
 
-   Lombardia (https://www.dati.lombardia.it/data.json)
+     - URL: http://dati.regione.sardegna.it/
+     - Harvester: "CKAN harvester for DCATAPIT"
+     - Configuration:
+
+           {"clean_tags":true,
+            "default_extras":{
+                "source_catalog_title":"Regione Sardegna",
+                "source_catalog_description":"Catalogo OpenData della Regione Sardegna", 
+                "source_catalog_homepage":"http://opendata.regione.sardegna.it/", 
+                "source_catalog_language":"ITA", 
+                "source_catalog_modified":"2017-01-01T00:00:00"}}
+
+   - [ ] Lombardia (https://www.dati.lombardia.it/data.json)
 
    The involved tags are mainly in geospatial data (same problem for Sardegna, Bolzano and Trentino)
 
