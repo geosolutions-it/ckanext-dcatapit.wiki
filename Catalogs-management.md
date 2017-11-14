@@ -7,6 +7,7 @@ Below some examples of some relevant catalogs to test during the ongoing develop
 
    - [x] Bari http://opendata.comune.bari.it/   
        - Harvester: "CKAN harvester for DCATAPIT"
+          - Groups are mapped to themes
        - Configuration:
 
              {"default_extras":{
@@ -18,6 +19,7 @@ Below some examples of some relevant catalogs to test during the ongoing develop
 
    - [x] Basilicata http://dati.regione.basilicata.it/
        - Harvester: "CKAN harvester for DCATAPIT"
+          - Groups are mapped to themes
        - Configuration:
 
              {"default_extras":{
@@ -29,6 +31,7 @@ Below some examples of some relevant catalogs to test during the ongoing develop
 
    - [x] Umbria http://dati.umbria.it/
        - Harvester: "CKAN harvester for DCATAPIT"
+          - Groups are mapped to themes
        - Configuration:
 
              {"clean_tags":true,
@@ -40,9 +43,11 @@ Below some examples of some relevant catalogs to test during the ongoing develop
                   "source_catalog_modified":"2017-01-01T00:00:00"}}
 
    - [ ] Marche http://goodpa.regione.marche.it/
+       - Questo catalogo non suddivide i dataset tramite gruppi.
 
    - [x] Veneto http://dati.veneto.it/
        - Harvester: "CKAN harvester for DCATAPIT"
+          - Groups are mapped to themes
        - Configuration:
 
              {"clean_tags":true,
