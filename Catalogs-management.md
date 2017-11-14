@@ -41,7 +41,17 @@ Below some examples of some relevant catalogs to test during the ongoing develop
 
    - [ ] Marche http://goodpa.regione.marche.it/
 
-   - [ ] Veneto http://dati.veneto.it/
+   - [x] Veneto http://dati.veneto.it/
+       - Harvester: "CKAN harvester for DCATAPIT"
+       - Configuration:
+
+             {"clean_tags":true,
+              "default_extras":{
+                  "source_catalog_title":"Regione Veneto",
+                  "source_catalog_description":"Catalogo OpenData della Regione Veneto",
+                  "source_catalog_homepage":"http://dati.veneto.it/", 
+                  "source_catalog_language":"ITA", 
+                  "source_catalog_modified":"2017-01-01T00:00:00"}}
 
 **2. CKAN catalogs not compliant with the DCAT-AP_IT profile which expose json file (data.json DCAT JSON harvester)**:
 
