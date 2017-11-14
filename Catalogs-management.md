@@ -27,7 +27,17 @@ Below some examples of some relevant catalogs to test during the ongoing develop
                  "source_catalog_language":"ITA", 
                  "source_catalog_modified":"2017-01-01T00:00:00"}}
 
-   - [ ] Umbria http://dati.umbria.it/
+   - [x] Umbria http://dati.umbria.it/
+       - Harvester: "CKAN harvester for DCATAPIT"
+       - Configuration:
+
+             {"clean_tags":true,
+              "default_extras":{
+                  "source_catalog_title":"Regione Umbria",
+                  "source_catalog_description":"Catalogo OpenData della Regione Umbria",  
+                  "source_catalog_homepage":"http://dati.umbria.it/", 
+                  "source_catalog_language":"ITA", 
+                  "source_catalog_modified":"2017-01-01T00:00:00"}}
 
    - [ ] Marche http://goodpa.regione.marche.it/
 
